@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "471920650179",
+    "project_id": "my-applications-3b33a",
+    "storage_bucket": "my-applications-3b33a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:471920650179:android:4e502d7c4107849f8c3f76",
+        "android_client_info": {
+          "package_name": "com.example.zuno"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "471920650179-ck9fjul9qo0nam9e129tdjp8es5fnjc7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.zuno",
+            "certificate_hash": "b5214638f8e374206934079b3ec26ba3e1387a72"
+          }
+        },
+        {
+          "client_id": "471920650179-n6tofm4g0c0tl914o8nakntjfo1gm18b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNQIRCqQZRLp1hWcd5cPCXZT3FyYeXxUo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "471920650179-n6tofm4g0c0tl914o8nakntjfo1gm18b.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "471920650179-etnr5t4f4bm8aqt76f30bitkb6ca91mf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.zuno"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
